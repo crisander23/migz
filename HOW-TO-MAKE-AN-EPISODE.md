@@ -15,6 +15,7 @@ Episode 2 is the best example to copy. Its files are named in each step. Run eve
 
 ## 2. Write the script
 Pattern: hook in 3 seconds > problem > something absurd > "Bakit ganito?" > the real rule > both sides > "Payag ka ba?" > short teaser for the next story.
+- **Relatable but funny.** Base every joke on something that really happens to Filipino families. For each scene ask: what really happens to people here? Example: Lolo finally watches a movie for free, but his eyes can no longer see it.
 - Aim for 60 to 90 seconds.
 - Do not mention episode numbers out loud. Each video must make sense by itself.
 - Fictional characters only. No real politicians or parties.

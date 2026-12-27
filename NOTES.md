@@ -4,7 +4,7 @@
 - Page name: **Payag Ka Ba?** Main character: **Migz** (Miguel). MIGZ = May Isip ang Gen Z.
 - Middle question: "Bakit ganito?" Last line, always: "Payag ka ba?"
 - Do not use "Member in Good Standing" as a meaning for the name.
-- Humor first, but educational. Painterly 3D, not plain 2D. ElevenLabs for voice only.
+- Humor first, but educational. Relatable: real situations Filipino families know, in every scene. Painterly 3D, not plain 2D. ElevenLabs for voice only.
 - When changing a finished video, make only the missing parts.
 - Do not mention other episode numbers in the spoken script. Each video should work by itself.
 - Characters are fictional. No real politicians or parties.

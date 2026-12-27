@@ -4,7 +4,7 @@ Notion is the main place for ideas, scripts and captions. If this repo and Notio
 
 | Page | What it is for |
 |---|---|
-| [Payag Ka Ba? Episode Ideas](https://app.notion.com/p/44307aa21bc88191a07bf0b2ea92c7d2) | All 17 episodes in story order, their status, story and full scripts |
+| [Payag Ka Ba? Episode Ideas](https://app.notion.com/p/44307aa21bc88191a07bf0b2ea92c7d2) | 17 episodes in story order plus 8 newer ideas, their status, story and full scripts |
 | [Payag Ka Ba? Info and Captions](https://app.notion.com/p/44307aa21bc881dea938d8ccfc20b935) | For each episode: caption, first comment, checked facts, sources and thumbnail text |
 
 The pages are private. Sign in with the owner's Notion account, or ask the owner to share them.
@@ -29,5 +29,7 @@ Episodes and captions are linked by the *Info and captions* column. Read the pag
 | 2 Unang Sweldo | 7 Commute, 8 Minimum Wage, 9 Presyo, 10 Online Sugal |
 | 3 Nasaan ang Pera? | 11 Tax Tax Tax, 12 Resibo, 13 Baha, 14 Ayuda |
 | 4 Isip Muna | 15 Asa sa AI, 16 Fake News, 17 Utang na Loob (finale) |
+
+**More ideas, no episode number yet:** Sino'ng Nag-iwan ng Ilaw?, Utang sa App, Family Business, Zero Balance Daw, Classroom sa Ilalim ng Puno, Nabasa Mo Ba?, Ikaw na ang Bahala, OFW: Isang Balikbayan Box.
 
 The files in `episodes/` are the older 16-episode list, kept only as a backup.
