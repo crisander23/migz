@@ -62,7 +62,11 @@ Then make the video:
 ## 9. Export and check
 Check the length, black frames, subtitle spelling and timing, and sound level. Then **a person must listen from start to end**, because Claude cannot hear the audio.
 
-## 10. Post
+## 10. Make the thumbnail
+1. Copy `blender3d/ep2_thumb.py` and `ep2_thumb_design.py`. The first makes the characters, the second adds the title. The commands are at the top of the first file.
+2. Use 2 to 6 big words and one clear joke. Keep words and signs away from the bottom quarter, and check that it reads well when tiny.
+
+## 11. Post
 1. Copy the caption, first comment and sources from the Notion captions page.
 2. Turn on the AI label and add the thumbnail.
 3. Pin the first comment, and reply to it with the sources.

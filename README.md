@@ -22,7 +22,7 @@ Every episode ends with "Payag ka ba?"
 | `episodes/` | Older episode list, backup only. The current one is in Notion. |
 | `ep2/` | Episode 2 voices and subtitles |
 | `video/` | Finished episode 1, and its scenes without captions or sound |
-| `thumbnail/` | Video thumbnails. Made with `thumb.py` and `thumb_design.py`. |
+| `thumbnail/` | Video thumbnails. Newest example: `ep2_thumb.py` and `ep2_thumb_design.py`. |
 | `posts/` | Pictures for page posts. The exam-day cast picture is made with `examday.py`. |
 | `logo/` | Profile picture, transparent logo, Facebook cover |
 | `voiceover/` | Voice lines, beat and sound effects |
