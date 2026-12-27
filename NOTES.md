@@ -23,7 +23,7 @@ Checked facts and sources:
 - Sources: https://gizmodo.com/how-much-water-does-ai-use-2000651905 and https://www.tomshardware.com/news/just-five-chatgpt-queries-can-use-16oz-of-water-say-researchers
 
 ## Next
-- Episode 2, "Bakit Migz?": voices recorded, scenes built, being rendered on December 27, 2026. Files: `blender3d/ep2.py`, `ep2_voice.py`, `ep2_music.py`, and the `ep2/` folder. Facts: RA 6713, Sec. 4 and 5(a), https://lawphil.net/statutes/repacts/ra1989/ra_6713_1989.html
+- Episode 2, "Bakit Migz?": video finished on December 27, 2026 (1:24), not posted yet. The owner still needs to watch it. Files: `blender3d/ep2.py`, `ep2_voice.py`, `ep2_music.py`, and the `ep2/` folder. Facts: RA 6713, Sec. 4 and 5(a), https://lawphil.net/statutes/repacts/ra1989/ra_6713_1989.html
 - After that: Episode 3, Fresh Grad.
 - Check the laws and facts for each new episode before writing its script.
 - Open question: Lola or Lolo in episode 10.
