@@ -9,6 +9,7 @@
 | Category | Digital creator |
 | Profile picture | `logo/payag-ka-ba-profile.png` |
 | Facebook cover | `logo/payag-ka-ba-facebook-cover.png` |
+| First video thumbnail | `thumbnail/civil-service-muna-thumbnail.png` |
 | First video | `video/migz-civil-service-muna.mp4` |
 
 ## First post caption
