@@ -25,8 +25,8 @@ Episodes and captions are linked by the *Info and captions* column. Read the pag
 ## Episode order (copied December 27, 2026)
 | Part | Episodes |
 |---|---|
-| 1 Bagong Trabaho | 1 Civil Service Muna, 2 Bakit Migz?, 3 Fresh Grad, 4 Valid ID, 5 Pila |
-| 2 Unang Sweldo | 6 Commute, 7 Minimum Wage, 8 Presyo, 9 Online Sugal, 10 Libre Kung Kailan Matanda |
+| 1 Bagong Trabaho | 1 Civil Service Muna, 2 Bakit Migz?, 3 Libre Kung Kailan Matanda, 4 Fresh Grad, 5 Valid ID, 6 Pila |
+| 2 Unang Sweldo | 7 Commute, 8 Minimum Wage, 9 Presyo, 10 Online Sugal |
 | 3 Nasaan ang Pera? | 11 Tax Tax Tax, 12 Resibo, 13 Baha, 14 Ayuda |
 | 4 Isip Muna | 15 Asa sa AI, 16 Fake News, 17 Utang na Loob (finale) |
 

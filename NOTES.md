@@ -24,9 +24,10 @@ Checked facts and sources:
 
 ## Next
 - Episode 2, "Bakit Migz?": video finished on December 27, 2026 (1:24), posted on December 27, 2026: https://www.facebook.com/reel/1501608071942887/ Files: `blender3d/ep2.py`, `ep2_voice.py`, `ep2_music.py`, and the `ep2/` folder. Facts: RA 6713, Sec. 4 and 5(a), https://lawphil.net/statutes/repacts/ra1989/ra_6713_1989.html
-- Next: Episode 3, Fresh Grad. Script draft 1 and checked facts (RA 11261) are in Notion. Waiting for the owner's OK before recording the voices.
+- Next: Episode 3, Libre Kung Kailan Matanda (Lolo). The owner moved it up because it is in the news. Script draft 1 and checked facts are in Notion. Waiting for the owner's OK before recording the voices.
+- After that: Episode 4, Fresh Grad. Its script draft 1 is also in Notion.
+- Pick topics that are relevant to current news, not only the next one in story order.
 - Check the laws and facts for each new episode before writing its script.
-- Open question: Lola or Lolo in episode 10.
 - Check that the page name is free on Facebook, Instagram and TikTok.
 - Check ElevenLabs' terms before earning money from the page (the Free plan may not allow it).
 - Ideas, scripts and captions are now in Notion. Links are in `NOTION.md`. The old online sheet is no longer used.
