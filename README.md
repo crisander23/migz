@@ -16,6 +16,7 @@ Every episode ends with "Payag ka ba?"
 | `STYLE-GUIDE.md` | Characters, look, colors, captions, voice and rules |
 | `HOW-TO-MAKE-AN-EPISODE.md` | Steps from idea to posting, and lessons learned |
 | `CLAUDE.md` | Short rules that Claude reads by itself |
+| `PAGE-SETUP.md` | Page name, bio, pictures and the first post caption |
 | `NOTES.md` | Decisions so far, facts already checked, what is next |
 | `episodes/` | Episode ideas as Excel and CSV |
 | `video/` | Finished episode 1, and its scenes without captions or sound |
