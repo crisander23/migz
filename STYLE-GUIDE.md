@@ -28,6 +28,7 @@ Logo lettering: Arial Black, cream and yellow with a dark outline, tilted 3 degr
 ## Sound
 - Narrator: Trisha, ElevenLabs voice `dnAENevCsYcH48CLVbqv`, model `eleven_v4`. ElevenLabs is for voice only.
 - Migz: Luigi, ElevenLabs voice `XfrpynvzEP8gcG1UgOVl`, model `eleven_v4`.
+- Lolo: our own voice, ElevenLabs `roNyGzxA4KfHpGdGCyqV`, model `eleven_v4`.
 - Beat: 66 BPM, made in code. Levels: voice 1.3, beat 0.16, effects 0.40 to 0.45. Music stops for the punchline.
 
 ## Rules

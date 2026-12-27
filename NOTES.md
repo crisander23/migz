@@ -24,7 +24,7 @@ Checked facts and sources:
 
 ## Next
 - Episode 2, "Bakit Migz?": video finished on December 27, 2026 (1:24), posted on December 27, 2026: https://www.facebook.com/reel/1501608071942887/ Files: `blender3d/ep2.py`, `ep2_voice.py`, `ep2_music.py`, and the `ep2/` folder. Facts: RA 6713, Sec. 4 and 5(a), https://lawphil.net/statutes/repacts/ra1989/ra_6713_1989.html
-- Next: Episode 3, Libre Kung Kailan Matanda (Lolo). The owner moved it up because it is in the news. Script draft 1 and checked facts are in Notion. Waiting for the owner's OK before recording the voices.
+- Next: Episode 3, Libre Kung Kailan Matanda (Lolo). The owner moved it up because it is in the news. Script draft 1 and checked facts are in Notion. Voice take 1 recorded (eleven_v4), waiting for the owner to listen. ElevenLabs flows: Lolo `RHMjIWncHF9MgBDn32fL`, Migz `zeVhd02d0wPz2N8FoHfl`, narrator `9OS5qNkwjNWGZ5AmASin`.
 - After that: Episode 4, Fresh Grad. Its script draft 1 is also in Notion.
 - Pick topics that are relevant to current news, not only the next one in story order.
 - Check the laws and facts for each new episode before writing its script.
@@ -37,5 +37,5 @@ Narrator now: Trisha `dnAENevCsYcH48CLVbqv`
 - **Migz (chosen 2026-12-27): Luigi `XfrpynvzEP8gcG1UgOVl`**. Tested, not chosen: Papacoy `4RDo9HA0CfaEBwutX76M`, Pio `StymX0JUYNoafvGtCcXl`
 - Boy Pangako: Pochology (advertising) `nOb2lRcB6wsTSNTLQpYD`, KC Reporter `9Qmq8ehdDs5SgKM9cEj0`
 - Nanay: Madam Elena `weVwDdxLoyB3VGk2p4zu`, Waray Upay `OQLeOSMsa3UYmeXkp8d5`
-- Lolo: Ramon `amWkAwuLby5AbYoVjuYw`
+- **Lolo (chosen 2026-12-27): our own designed voice "Lolo (Payag Ka Ba?)" `roNyGzxA4KfHpGdGCyqV`**, saved in the owner's ElevenLabs account. Tested, not chosen: Ramon `amWkAwuLby5AbYoVjuYw`, Ka Banong `WZd8e87fsUNYiVqxcNJV`, Ka Bano `FqzpprRtd23J6Gxvyciz`
 - Other narrators: Camille `BtcCEANLn920ZIoN9grW`, Nene `6LW3c1KIrbSiLq6DZ0tr`, Kalbong Pinoy `Y4fj21seM9UBKpHrz28R`
