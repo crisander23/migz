@@ -14,7 +14,7 @@ Episodes 2 and 3 are the best examples to copy (Episode 3 has the newest helpers
 2. Check every law, number and claim with a real source. Save the links on its captions page and set Facts to *Checked*.
 
 ## 2. Write the script
-Pattern: hook in 3 seconds > problem > something absurd > "Bakit ganito?" > the real rule > both sides > "Payag ka ba?" > short teaser for the next story.
+Pattern: hook in 3 seconds > problem > something absurd > "Bakit ganito?" > the real rule > both sides > "Payag ka ba?" **The video ends there.** No teaser for the next story after it.
 - **Relatable but funny.** Base every joke on something that really happens to Filipino families. For each scene ask: what really happens to people here? Example: Lolo finally watches a movie for free, but his eyes can no longer see it.
 - Aim for 60 to 90 seconds.
 - Do not mention episode numbers out loud. Each video must make sense by itself.

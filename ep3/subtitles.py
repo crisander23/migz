@@ -13,6 +13,8 @@ L=[("*Otsenta* na si Lolo!",.3,1.9,T2,.038),("Happy birthday po, *'Lo!*",2.25,3.
 ("Source: RA 11982, Sec. 1",47.95,58.5,.1,.02),("Source: Manila Bulletin, Aug. 26, 2026",58.9,67.0,.075,.02)]
 L=[(t,a+8*(a>8.15),b+8*(a>8.15),y,z) for t,a,b,y,z in L]   # after the added cinema lobby
 L+=[("Ano kaya'ng *panonoorin* ko",8.4,10.4,.72,.034),("sa *MMFF 2026?*",10.45,13.2,.72,.042),("Ah!",13.3,14.15,.72,.042),("*The Greatest Showdown!*",14.2,16.1,.72,.036)]
+END=100.2   # the video ends on "Payag ka ba?"; the teaser after it was cut
+L=[x for x in L if x[1]<END]
 def api(u,b=None): return json.load(urllib.request.urlopen(urllib.request.Request('http://localhost:4173'+u,None if b is None else json.dumps(b).encode(),{'Content-Type':'application/json'})))
 s=api('/api/state'); p=s['project']; assert 'Libre Kung' in p['name'],p['name']
 p['texts']=[dict(id=f't_ep3_{i:02d}',text=t,start=a,end=b,x=.5,y=y,size=z,color='#fff6e3',accent='#f7c948',font='sans',emphasis='none',style='box',anim='fade' if z==.02 else 'pop',caption=False,times=[]) for i,(t,a,b,y,z) in enumerate(L)]
