@@ -21,7 +21,7 @@ Every episode ends with "Payag ka ba?"
 | `episodes/` | Episode ideas as Excel and CSV |
 | `video/` | Finished episode 1, and its scenes without captions or sound |
 | `thumbnail/` | Video thumbnails. Made with `thumb.py` and `thumb_design.py`. |
-| `posts/` | Pictures for page posts. The cast picture is made with `cast.py` and `cast_design.py`. |
+| `posts/` | Pictures for page posts. The exam-day cast picture is made with `examday.py`. |
 | `logo/` | Profile picture, transparent logo, Facebook cover |
 | `voiceover/` | Voice lines, beat and sound effects |
 | `blender3d/` | Code for the characters, places, scenes, logo and music |
