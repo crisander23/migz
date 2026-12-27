@@ -1,0 +1,28 @@
+# Payag Ka Ba?
+
+Funny, educational 3D stories about Filipino social issues, starring **MIGZ: May Isip ang Gen Z**.
+Every episode ends with "Payag ka ba?"
+
+## Continue on another PC
+1. Get the project: `git clone https://github.com/crisander23/migz.git C:\migz`. Keep the path short, because Blender fails in very long folder paths.
+2. Open `C:\migz` in Claude Code. It reads `CLAUDE.md` by itself. Say: *"Read the guides, then continue."*
+3. For new 3D scenes, get Blender 5.3.1 (portable zip, from blender.org) and unzip it to a short path. The scenes use Windows fonts, so use a Windows PC.
+4. Install the Python helpers: `pip install numpy pillow openpyxl`. Install ffmpeg too.
+5. Connect ElevenLabs in Claude for new voice lines. Sandesk Editor is optional, for captions and the timeline.
+
+## What is here
+| Folder or file | What it is |
+|---|---|
+| `STYLE-GUIDE.md` | Characters, look, colors, captions, voice and rules |
+| `HOW-TO-MAKE-AN-EPISODE.md` | Steps from idea to posting, and lessons learned |
+| `CLAUDE.md` | Short rules that Claude reads by itself |
+| `NOTES.md` | Decisions so far, facts already checked, what is next |
+| `episodes/` | Episode ideas as Excel and CSV |
+| `video/` | Finished episode 1, and its scenes without captions or sound |
+| `logo/` | Profile picture, transparent logo, Facebook cover |
+| `voiceover/` | Voice lines, beat and sound effects |
+| `blender3d/` | Code for the characters, places, scenes, logo and music |
+| `sandesk/` | Copy of the episode 1 editing project, for reference |
+
+## Making scenes
+Copy `blender3d/episode_template.py` for a new episode. The commands are at the top of that file.

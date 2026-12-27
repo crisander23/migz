@@ -1,0 +1,9 @@
+# Payag Ka Ba? (for Claude)
+
+Read `STYLE-GUIDE.md`, `NOTES.md` and `HOW-TO-MAKE-AN-EPISODE.md` before doing any work here.
+
+- The owner likes simple, friendly answers in English with Taglish jokes.
+- Funny and educational, painterly 3D, never plain 2D. Show both sides and real sources.
+- ElevenLabs is for voice only. Say the credit cost, and get an OK on the script first.
+- Change only the part that was asked for. Do not re-render finished scenes.
+- Ask before pushing, posting or deleting anything.

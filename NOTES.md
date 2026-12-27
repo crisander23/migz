@@ -1,0 +1,38 @@
+# Notes
+
+## Decisions
+- Page name: **Payag Ka Ba?** Main character: **Migz** (Miguel). MIGZ = May Isip ang Gen Z.
+- Middle question: "Bakit ganito?" Last line, always: "Payag ka ba?"
+- Do not use "Member in Good Standing" as a meaning for the name.
+- Humor first, but educational. Painterly 3D, not plain 2D. ElevenLabs for voice only.
+- When changing a finished video, make only the missing parts.
+- Characters are fictional. No real politicians or parties.
+
+## Episode 1: Civil Service Muna (done, 1:38)
+Checked facts and sources:
+- Passing score 80: https://mb.com.ph/2026/05/05/march-2026-civil-service-exam-results-are-out-csc
+- Honor graduate eligibility: https://csc.gov.ph/special-eligibilities/honor-graduate-eligibility
+- Bar and board eligibility: https://csc.gov.ph/special-eligibilities/bar-board-eligibility
+- Qualifications of elected officials: https://www.rappler.com/newsbreak/iq/108837-qualifications-philippine-elective-positions
+- Supreme Court, G.R. No. 157870 (about senators): https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/47712
+
+## Episode 15: Asa sa AI (idea, facts started)
+- Tone: do not glorify AI ("huwag santuhin"). Show benefits and risks, and say the video had help from AI.
+- Water joke: estimates per question vary a lot. Google says about 0.26 mL for a median Gemini text prompt; a university study estimated about half a liter per 5 to 50 ChatGPT questions, including power plants, and that figure is disputed.
+- Sources: https://gizmodo.com/how-much-water-does-ai-use-2000651905 and https://www.tomshardware.com/news/just-five-chatgpt-queries-can-use-16oz-of-water-say-researchers
+
+## Next
+- Episode 2, "Bakit Migz?": write the script. Then Fresh Grad.
+- Check the laws and facts for each new episode before writing its script.
+- Open question: Lola or Lolo in episode 12.
+- Check that the page name is free on Facebook, Instagram and TikTok.
+- Check ElevenLabs' terms before earning money from the page (the Free plan may not allow it).
+- Online episode sheet: https://claude.ai/artifact/KdqraaFjZSCthbRqZz1snE
+
+## Voice options (Filipino, ElevenLabs)
+Narrator now: Trisha `dnAENevCsYcH48CLVbqv`
+- Migz: Luigi `XfrpynvzEP8gcG1UgOVl`, Papacoy `4RDo9HA0CfaEBwutX76M`, Pio `StymX0JUYNoafvGtCcXl`
+- Boy Pangako: Pochology (advertising) `nOb2lRcB6wsTSNTLQpYD`, KC Reporter `9Qmq8ehdDs5SgKM9cEj0`
+- Nanay: Madam Elena `weVwDdxLoyB3VGk2p4zu`, Waray Upay `OQLeOSMsa3UYmeXkp8d5`
+- Lolo: Ramon `amWkAwuLby5AbYoVjuYw`
+- Other narrators: Camille `BtcCEANLn920ZIoN9grW`, Nene `6LW3c1KIrbSiLq6DZ0tr`, Kalbong Pinoy `Y4fj21seM9UBKpHrz28R`
