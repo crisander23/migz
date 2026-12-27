@@ -1,0 +1,14 @@
+# Episode 2 subtitles: python ep2/subtitles.py  -> puts the subtitles in the open Sandesk project (it must be the Episode 2 one)
+import json,urllib.request
+M,T=.70,.14
+L=[("Ito si *Migz.*",.05,1.3,M,.038),("*Tahimik* lang siya,",1.35,2.6,M,.036),("kaya *ako* ang\nmagsasalita para sa—",2.65,4.9,M,.034),("Ate... *ako na po.*",5,6.95,M,.04),("Ay! May *boses* ka pala?",7.2,9.15,M,.034),("Opo.",9.35,10.05,M,.038),("Wala lang pong\n*nagtatanong.*",10.15,11.65,M,.036),
+("*Miguel* sa birth certificate.",12,13.7,T,.032),("*Migz* sa tropa.",13.85,15.05,T,.036),("Pero sa *opisina...*",15.15,16.4,T,.036),("*HOY!*",16.45,17.2,T,.06),("...Hoy.",17.35,18.25,T,.036),
+("Pagdating ni *Boy Pangako...*",18.7,20.5,M,.032),("Good morning po, *SIR!*",20.6,22.1,M,.036),("*Hoy!* Ano nga ulit\nang pangalan mo?",22.5,24.55,M,.034),("Migz po, Sir. With a *Z.*",24.8,26.45,T,.034),("Bakit may *Z?*",26.7,27.7,M,.038),("Ah... *eh ako?*",31,33.4,M,.038),("...Mana po ako\nkay *Nanay.*",35.2,38.2,M,.042),
+("*Bakit ganito?*",38.5,39.6,M,.038),("'Pag may posisyon, *\"Sir.\"*",39.7,41.1,M,.032),("'Pag ordinaryong tao, *\"Hoy.\"*",41.2,43.15,M,.031),("*Quick lesson!*",43.4,44.45,.5,.04),("Sa batas, dapat *mabilis,*\n*magalang,* at *sapat*",44.55,48,.5,.032),("ang serbisyo ng gobyerno\nsa publiko.",48.05,50.25,.5,.032),("At *bawal* mag-discriminate,",50.5,52,.72,.032),("lalo na sa *mahihirap.*",52.05,53.45,.72,.034),
+("At 'pag *sumulat* ka\nsa kanila,",53.65,55.2,.7,.034),("dapat sumagot sila sa loob\nng *15 working days.*",55.25,58.3,.7,.032),("Sabi ng iba, natural lang na\nmas magalang tayo sa *boss.*",58.6,62.25,.72,.031),("Sabi naman ng iba,\nang *respeto,*",62.4,64.75,.72,.032),("hindi dapat naka-base\nsa *posisyon.*",64.8,66.95,.72,.032),
+("Puwede namang *pareho.*",67.1,68.35,.2,.034),("*\"Sir\"* siya.",68.4,69.3,.2,.036),("Ako naman, *may pangalan.*",69.35,71,.2,.034),("Dapat *pantay* ang trato\nsa lahat.",71.3,73.35,.72,.036),("*PAYAG KA BA?*",73.7,75.9,.77,.055),("Uy, *Migz!*",76.2,77.1,M,.04),("Paano ka ba *napunta* dito?",77.15,78.6,M,.033),
+("Naku...",79.3,80.05,T,.036),("*entry level* daw.",80.1,81.5,T,.036),("*Five years'* experience.",81.6,84.2,T,.036),("Source: RA 6713, Sec. 4",45,53.4,.1,.02),("Source: RA 6713, Sec. 5(a)",55.3,58.3,.1,.02)]
+def api(u,b=None): return json.load(urllib.request.urlopen(urllib.request.Request('http://localhost:4173'+u,None if b is None else json.dumps(b).encode(),{'Content-Type':'application/json'})))
+s=api('/api/state'); p=s['project']; assert 'Bakit Migz' in p['name'],p['name']
+p['texts']=[dict(id=f't_ep2_{i:02d}',text=t,start=a,end=b,x=.5,y=y,size=z,color='#fff6e3',accent='#f7c948',font='sans',emphasis='none',style='box',anim='fade' if z==.02 else 'pop',caption=False,times=[]) for i,(t,a,b,y,z) in enumerate(L)]
+r=api('/api/edit',dict(rev=s['rev'],project=p,summary='Placed the Episode 2 subtitles')); print(len(r['project']['texts']),'subtitles; windows open:',r['windows'])

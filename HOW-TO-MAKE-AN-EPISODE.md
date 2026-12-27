@@ -1,20 +1,77 @@
-# How to make a new episode
+# How to make an episode
 
-1. **Pick an idea** in `episodes/`. The online sheet in `NOTES.md` is the newest list.
-2. **Check the facts and laws** with real sources. Keep the links for `NOTES.md` and the on-screen source notes.
-3. **Write the script** (45 to 60 seconds): hook in 3 seconds, problem, absurd twist, "Bakit ganito?", the real rule, both sides, "Payag ka ba?" Get the owner's OK before using any voice credits.
-4. **Make the voice** in ElevenLabs (voice only). Measure when each phrase starts and ends.
-5. **Build the scenes.** Copy `blender3d/episode_template.py`, reuse the people from `lib.py` and the places from `sets.py`, and match the shots to the voice times.
-6. **Preview first:** two frames per shot, joined with `sheet.py`. Fix hidden hands, blocked signs and text that is hard to read.
-7. **Render the final frames** at 864x1536, 24 fps, two renders at once at most on a 4 GB graphics card.
-8. **Make the video from the frames:**
-   `ffmpeg -framerate 24 -start_number 0 -i out/f%05d.png -vf "scale=1080:1920:flags=lanczos,unsharp=5:5:0.5" -c:v libx264 -crf 15 -pix_fmt yuv420p scenes.mp4`
-9. **Add sound and captions.** Beat at 66 BPM (`music.py` shows how), music off for the punchline. Caption style is in `STYLE-GUIDE.md`.
-10. **Check the export:** length, no black frames, captions on time, sound level. Then listen to it once from start to end.
-11. **Post** with the AI label on. Update the episode status.
+Episode 2 is the best example to copy. Its files are named in each step. Run every command from the main folder of this repo.
+
+## What you need
+- **Blender 5.3.1** (portable) for the 3D scenes. Keep it and this repo in short folder paths.
+- **Python** with `pip install numpy pillow openpyxl`, and **ffmpeg**.
+- **ElevenLabs** connected in Claude, for voices only.
+- **Notion** connected in Claude. See `NOTION.md`.
+- **Sandesk Editor** for subtitles and export.
+
+## 1. Pick the episode and check the facts
+1. In Notion, open the next episode in story order.
+2. Check every law, number and claim with a real source. Save the links on its captions page and set Facts to *Checked*.
+
+## 2. Write the script
+Pattern: hook in 3 seconds > problem > something absurd > "Bakit ganito?" > the real rule > both sides > "Payag ka ba?" > short teaser for the next story.
+- Aim for 60 to 90 seconds.
+- Do not mention episode numbers out loud. Each video must make sense by itself.
+- Fictional characters only. No real politicians or parties.
+- Save the script on the Notion episode page. **Get the owner's OK before recording**, because recording uses credits.
+
+## 3. Record the voices
+- Model `eleven_v4`. Narrator: Trisha. Migz: Luigi. The ids are in `NOTES.md`.
+- Make one recording per voice with all of that person's lines. Acting notes such as `[shy]` and `[pause]` also cost credits.
+- For a mistake, record only that line again. Never repeat a full recording just to retry.
+- Save the MP3s in `ep2/voice/` (use `ep3/voice/` for the next one, and so on).
+
+## 4. Put the conversation in order
+1. Make a WAV of each MP3: `ffmpeg -i ep2/voice/migz.mp3 -ar 48000 -ac 1 ep2/voice/migz.wav`
+2. Copy `blender3d/ep2_voice.py`. Its list says which recording, where to cut, and when the line plays.
+3. Run `python blender3d/ep2_voice.py`. It makes `dialog.wav`. These times control everything after this.
+
+## 5. Build the scenes
+- Copy `blender3d/ep2.py`, or `episode_template.py` for a simple start.
+- Characters come from `lib.py`, places and props from `sets.py`.
+- Each shot has a start and end time that matches the voice.
+- Leave space for subtitles: no faces or signs behind them.
+
+## 6. Preview before the full render
+`blender -b --factory-startup -P blender3d/ep2.py -- out/preview 0,1,2 0.35/0.85 432 768`
+
+This makes two small pictures per shot in seconds. Look for hidden faces, people overlapping, hands through props, and signs that are hard to read. Fix those first.
+
+## 7. Render all the frames
+`blender -b --factory-startup -P blender3d/ep2.py -- out/full 0,1,2 full 864 1536`
+
+- Split the shots into two groups and run at most two renders at once on a 4 GB graphics card.
+- An 85-second episode is about 2,000 frames and took about 25 minutes on the current PC (RTX 3050 laptop).
+- If it stops, run the same command again. Finished frames are skipped.
+
+Then make the video:
+
+`ffmpeg -framerate 24 -start_number 0 -i out/full/f%05d.png -vf "scale=1080:1920:flags=lanczos,unsharp=5:5:0.5" -c:v libx264 -crf 15 -pix_fmt yuv420p scenes.mp4`
+
+## 8. Add music, sounds and subtitles
+1. Run `python blender3d/ep2_music.py`. The beat stops for the punchlines.
+2. In Sandesk, make a new 9:16 project. Add the video, `dialog.wav`, `beat.wav` and `sfx.wav`. Volumes: voice 1.3, beat 0.16, effects about 0.42.
+3. Run `python ep2/subtitles.py` to place the subtitles.
+4. Keep subtitles at about 70% of the height or higher. Facebook covers roughly the bottom quarter of a Reel. If Migz holds a sign, put them near the top.
+
+## 9. Export and check
+Check the length, black frames, subtitle spelling and timing, and sound level. Then **a person must listen from start to end**, because Claude cannot hear the audio.
+
+## 10. Post
+1. Copy the caption, first comment and sources from the Notion captions page.
+2. Turn on the AI label and add the thumbnail.
+3. Pin the first comment, and reply to it with the sources.
+4. In Notion, set Status to *Posted* and add the video link.
+5. Update `NOTES.md` and push to GitHub.
 
 ## Lessons learned
-- Keep the project in a short folder path. Blender fails in very long ones.
 - To change a finished video, make only the new or changed part.
-- In Sandesk, a sleeping editor tab can stall the export. Reload the tab and export again.
-- Put the spelling of names in captions **and** props (Migz, with a Z).
+- A sleeping Sandesk tab can stall the export. Reload the tab and export again.
+- Sandesk drops subtitles if there is no video on the timeline yet.
+- Spell Migz with a Z in subtitles **and** props.
+- ElevenLabs Free plan: credit "Made with ElevenLabs". Check its terms before earning money from the page.

@@ -17,8 +17,6 @@ Si Migz, nag-exam para makapasok sa gobyerno. 'Yung boss niya? Sumayaw lang. ðŸ˜
 
 Dapat may civil service exam din ang mga politiko. Payag ka ba? ðŸ‘‡
 
-Ginawa sa tulong ng AI. Ang kuwento at opinyon, sa atin.
-
 #PayagKaBa #Migz #MayIsipAngGenZ #CivilService
 
 ## Before posting

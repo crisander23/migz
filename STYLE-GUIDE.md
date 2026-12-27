@@ -2,7 +2,7 @@
 
 **Page:** Payag Ka Ba? - funny, educational Filipino social-issue stories.
 **Bio:** MIGZ: May Isip ang Gen Z. Nakakatawa... hanggang sa mapaisip ka. Payag ka ba?
-**Format:** vertical 1080x1920, 45 to 60 seconds, always ending with "Payag ka ba?"
+**Format:** vertical 1080x1920, 60 to 90 seconds, always ending with "Payag ka ba?"
 
 ## Characters
 - **Migz (hero):** real name Miguel. **MIGZ = May Isip ang Gen Z.** short black hair, thick eyebrows, beard, pearl earrings, oversized white tee. Palengke vendor's child. Hardworking, tired, honest. Says "Sana all."
@@ -22,11 +22,12 @@ Migz has a problem > something absurd happens > "Bakit ganito?" > the real rule,
 Yellow #f7c948, cream #fff6e3, dark #1f1a24, red #b5302a, blue #2f6b8a, green #2f8a4a
 
 ## Captions
-Bold sans, cream on a dark box, key words yellow, pop animation, size 0.030 to 0.038 (big punchlines 0.042 to 0.065). Source notes: size 0.02 near the top, one line.
+Bold sans, cream on a dark box, key words yellow, pop animation, size 0.030 to 0.038 (big punchlines 0.042 to 0.065). Source notes: size 0.02 near the top, one line. Keep subtitles at about 70% of the height or higher, because Facebook covers the bottom of Reels.
 Logo lettering: Arial Black, cream and yellow with a dark outline, tilted 3 degrees.
 
 ## Sound
 - Narrator: Trisha, ElevenLabs voice `dnAENevCsYcH48CLVbqv`, model `eleven_v4`. ElevenLabs is for voice only.
+- Migz: Luigi, ElevenLabs voice `XfrpynvzEP8gcG1UgOVl`, model `eleven_v4`.
 - Beat: 66 BPM, made in code. Levels: voice 1.3, beat 0.16, effects 0.40 to 0.45. Music stops for the punchline.
 
 ## Rules

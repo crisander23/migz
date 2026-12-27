@@ -8,17 +8,19 @@ Every episode ends with "Payag ka ba?"
 2. Open `C:\migz` in Claude Code. It reads `CLAUDE.md` by itself. Say: *"Read the guides, then continue."*
 3. For new 3D scenes, get Blender 5.3.1 (portable zip, from blender.org) and unzip it to a short path. The scenes use Windows fonts, so use a Windows PC.
 4. Install the Python helpers: `pip install numpy pillow openpyxl`. Install ffmpeg too.
-5. Connect ElevenLabs in Claude for new voice lines. Sandesk Editor is optional, for captions and the timeline.
+5. Connect ElevenLabs in Claude for new voice lines, and Notion for ideas, scripts and captions (see `NOTION.md`). Sandesk Editor is optional, for captions and the timeline.
 
 ## What is here
 | Folder or file | What it is |
 |---|---|
+| `NOTION.md` | **Where our Notion is:** ideas, scripts and captions, and how to use it |
 | `STYLE-GUIDE.md` | Characters, look, colors, captions, voice and rules |
-| `HOW-TO-MAKE-AN-EPISODE.md` | Steps from idea to posting, and lessons learned |
+| `HOW-TO-MAKE-AN-EPISODE.md` | Full step-by-step guide from idea to posting |
 | `CLAUDE.md` | Short rules that Claude reads by itself |
 | `PAGE-SETUP.md` | Page name, bio, pictures and the first post caption |
 | `NOTES.md` | Decisions so far, facts already checked, what is next |
-| `episodes/` | Episode ideas as Excel and CSV |
+| `episodes/` | Older episode list, backup only. The current one is in Notion. |
+| `ep2/` | Episode 2 voices and subtitles |
 | `video/` | Finished episode 1, and its scenes without captions or sound |
 | `thumbnail/` | Video thumbnails. Made with `thumb.py` and `thumb_design.py`. |
 | `posts/` | Pictures for page posts. The exam-day cast picture is made with `examday.py`. |
@@ -28,4 +30,4 @@ Every episode ends with "Payag ka ba?"
 | `sandesk/` | Copy of the episode 1 editing project, for reference |
 
 ## Making scenes
-Copy `blender3d/episode_template.py` for a new episode. The commands are at the top of that file.
+Copy `blender3d/ep2.py` for a full episode, or `blender3d/episode_template.py` for a simple start. The commands are in `HOW-TO-MAKE-AN-EPISODE.md`.

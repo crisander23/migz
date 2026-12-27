@@ -6,6 +6,7 @@
 - Do not use "Member in Good Standing" as a meaning for the name.
 - Humor first, but educational. Painterly 3D, not plain 2D. ElevenLabs for voice only.
 - When changing a finished video, make only the missing parts.
+- Do not mention other episode numbers in the spoken script. Each video should work by itself.
 - Characters are fictional. No real politicians or parties.
 
 ## Episode 1: Civil Service Muna (done, 1:38)
@@ -22,16 +23,17 @@ Checked facts and sources:
 - Sources: https://gizmodo.com/how-much-water-does-ai-use-2000651905 and https://www.tomshardware.com/news/just-five-chatgpt-queries-can-use-16oz-of-water-say-researchers
 
 ## Next
-- Episode 2, "Bakit Migz?": write the script. Then Fresh Grad.
+- Episode 2, "Bakit Migz?": voices recorded, scenes built, being rendered on December 27, 2026. Files: `blender3d/ep2.py`, `ep2_voice.py`, `ep2_music.py`, and the `ep2/` folder. Facts: RA 6713, Sec. 4 and 5(a), https://lawphil.net/statutes/repacts/ra1989/ra_6713_1989.html
+- After that: Episode 3, Fresh Grad.
 - Check the laws and facts for each new episode before writing its script.
-- Open question: Lola or Lolo in episode 12.
+- Open question: Lola or Lolo in episode 10.
 - Check that the page name is free on Facebook, Instagram and TikTok.
 - Check ElevenLabs' terms before earning money from the page (the Free plan may not allow it).
-- Online episode sheet: https://claude.ai/artifact/KdqraaFjZSCthbRqZz1snE
+- Ideas, scripts and captions are now in Notion. Links are in `NOTION.md`. The old online sheet is no longer used.
 
 ## Voice options (Filipino, ElevenLabs)
 Narrator now: Trisha `dnAENevCsYcH48CLVbqv`
-- Migz: Luigi `XfrpynvzEP8gcG1UgOVl`, Papacoy `4RDo9HA0CfaEBwutX76M`, Pio `StymX0JUYNoafvGtCcXl`
+- **Migz (chosen 2026-12-27): Luigi `XfrpynvzEP8gcG1UgOVl`**. Tested, not chosen: Papacoy `4RDo9HA0CfaEBwutX76M`, Pio `StymX0JUYNoafvGtCcXl`
 - Boy Pangako: Pochology (advertising) `nOb2lRcB6wsTSNTLQpYD`, KC Reporter `9Qmq8ehdDs5SgKM9cEj0`
 - Nanay: Madam Elena `weVwDdxLoyB3VGk2p4zu`, Waray Upay `OQLeOSMsa3UYmeXkp8d5`
 - Lolo: Ramon `amWkAwuLby5AbYoVjuYw`
