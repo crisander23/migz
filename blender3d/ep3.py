@@ -253,12 +253,17 @@ def v25():
         p.pose(lean=lp(1,3,h),up=.18*abs(S(s*8))*h,yaw=24*w+6*h,nod=lp(-13,-9,h),tilt=lp(6,3,h),look=(14*w,16),brow=(.05+.07*h,.1+.03*h),blink=blink(t,.18),L=(lp(12,150,h),lp(24,10,h),lp(60,16,h),lp(30,0,h)),A=(16,40,lp(118,96,h),44),**talk(s,[XA,XB],'grin'))
         n=ez(s,1.2,1.5); m.pose(yaw=-24*n,nod=-2-7*h,tilt=4*n,look=(-10*n,10*h),mouth='flat' if not h else 'grin',brow=(.02+.08*h,.08),blink=blink(t,.28,.7),L=(16,44,86,46),A=(16,44,86,46)); k=ez(c-200,0,XD); return (lp(-.5,.4,k),lp(-10.6,-9.8,k),5.0),(0,0,5.9),24,lp(-2,1,k)
     return u
-EP=[(v00,0,2.1),(v01,2.1,6.45),(v02,6.45,8.15),(v03,8.15,10.85),(v04,10.85,14.9),(v05,14.9,18.7),(v06,18.7,22.8),(v07,22.8,25.9),(v08,25.9,29.5),(v09,29.5,32.9),(v10,32.9,36.5),(v11,36.5,40.1),(v12,40.1,42.3),(v13,42.3,46.6),(v14,46.6,58.6),(v15,58.6,64.3),(v16,64.3,67.1),(v17,67.1,71.0),(v18,71.0,76.9),(v19,76.9,80.8),(v20,80.8,86.2),(v21,86.2,92.2),(v22,92.2,95.9),(v23,95.9,101.3),(v24,101.3,105.6),(v25,200,200+XD)]
+def v26():
+    # 2 more seconds of the blurry screen, for Lolo's added line; it continues the end of v03 and is numbered from 300 s
+    u0=v03()
+    def u(t,c): P,T_,l,r=u0(t-300+10.83,10.85); k=ez(c,300,302); return (P[0],lp(6.2,5.8,k),P[2]),T_,l,r
+    return u
+EP=[(v00,0,2.1),(v01,2.1,6.45),(v02,6.45,8.15),(v03,8.15,10.85),(v04,10.85,14.9),(v05,14.9,18.7),(v06,18.7,22.8),(v07,22.8,25.9),(v08,25.9,29.5),(v09,29.5,32.9),(v10,32.9,36.5),(v11,36.5,40.1),(v12,40.1,42.3),(v13,42.3,46.6),(v14,46.6,58.6),(v15,58.6,64.3),(v16,64.3,67.1),(v17,67.1,71.0),(v18,71.0,76.9),(v19,76.9,80.8),(v20,80.8,86.2),(v21,86.2,92.2),(v22,92.2,95.9),(v23,95.9,101.3),(v24,101.3,105.6),(v25,200,200+XD),(v26,300,302)]
 if __name__=='__main__':
     a=sys.argv[sys.argv.index('--')+1:]; out,ids,mode,w,h=os.path.abspath(a[0]),[int(x) for x in a[1].split(',')],a[2],int(a[3]),int(a[4]); os.makedirs(out,exist_ok=True)
     for i in ids:
         try:
-            f,t0,t1=EP[i]; lib._m.clear(); reset(); setup(w,h,'#8a7a78' if f is not v03 else '#4a4a78',.5,4,16 if mode!='full' else 20); u=f(); cam=camera((0,-8,4),(0,0,4),24); sc=bpy.context.scene; T0=time.time()
+            f,t0,t1=EP[i]; lib._m.clear(); reset(); setup(w,h,'#8a7a78' if f not in (v03,v26) else '#4a4a78',.5,4,16 if mode!='full' else 20); u=f(); cam=camera((0,-8,4),(0,0,4),24); sc=bpy.context.scene; T0=time.time()
             fr=range(round(t0*24),round(t1*24)) if mode=='full' else [int(24*(t0+(t1-t0)*float(m))) for m in mode.split('/')]
             if os.environ.get('HALF'): fr=fr[int(os.environ['HALF'])::2]   # HALF=0 and HALF=1 share one long shot between two renders
             for j,n in enumerate(fr):
