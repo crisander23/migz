@@ -10,7 +10,7 @@
 | Profile picture | `logo/payag-ka-ba-profile.png` |
 | Facebook cover | `logo/payag-ka-ba-facebook-cover.png` |
 | First video thumbnail | `thumbnail/civil-service-muna-thumbnail.png` |
-| First video | Civil Service Muna (kept on the owner's PC, not here) |
+| First video | Civil Service Muna (kept in the owner's Google Drive, not here) |
 
 ## First post caption
 Si Migz, nag-exam para makapasok sa gobyerno. 'Yung boss niya? Sumayaw lang. 😅
