@@ -3,3 +3,8 @@ out/
 *.blend1
 .env
 ep*/voice/*.wav
+# no videos on GitHub: finished videos are kept in Google Drive
+*.mp4
+*.mov
+*.webm
+*.zip
