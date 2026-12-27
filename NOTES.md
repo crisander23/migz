@@ -24,7 +24,7 @@ Checked facts and sources:
 
 ## Next
 - Episode 2, "Bakit Migz?": video finished on December 27, 2026 (1:24), posted on December 27, 2026: https://www.facebook.com/reel/1501608071942887/ Files: `blender3d/ep2.py`, `ep2_voice.py`, `ep2_music.py`, and the `ep2/` folder. Facts: RA 6713, Sec. 4 and 5(a), https://lawphil.net/statutes/repacts/ra1989/ra_6713_1989.html
-- Next: Episode 3, Libre Kung Kailan Matanda (Lolo). The owner moved it up because it is in the news. Script draft 1 and checked facts are in Notion. Voice take 1 recorded (eleven_v4), waiting for the owner to listen. ElevenLabs flows: Lolo `RHMjIWncHF9MgBDn32fL`, Migz `zeVhd02d0wPz2N8FoHfl`, narrator `9OS5qNkwjNWGZ5AmASin`.
+- Episode 3, "Libre Kung Kailan Matanda": video finished on December 27, 2026 (1:53), not posted yet. Files: `blender3d/ep3.py`, `ep3_voice.py`, `ep3_music.py`, `ep3_screen.png`, and the `ep3/` folder. The cinema lobby (MMFF 2026) was added later as shot 25: it is numbered from 200 seconds and goes in after frame 195. Later voice, sound and subtitle times move by 8 seconds in their own scripts. ElevenLabs flows: Lolo `RHMjIWncHF9MgBDn32fL`, Migz `zeVhd02d0wPz2N8FoHfl`, narrator `9OS5qNkwjNWGZ5AmASin`.
 - After that: Episode 4, Fresh Grad. Its script draft 1 is also in Notion.
 - Pick topics that are relevant to current news, not only the next one in story order.
 - Check the laws and facts for each new episode before writing its script.

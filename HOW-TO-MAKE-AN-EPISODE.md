@@ -1,6 +1,6 @@
 # How to make an episode
 
-Episode 2 is the best example to copy. Its files are named in each step. Run every command from the main folder of this repo.
+Episodes 2 and 3 are the best examples to copy (Episode 3 has the newest helpers: signs, papers, cake, Lolo). Its files are named in each step. Run every command from the main folder of this repo.
 
 ## What you need
 - **Blender 5.3.1** (portable) for the 3D scenes. Keep it and this repo in short folder paths.
@@ -75,6 +75,9 @@ Check the length, black frames, subtitle spelling and timing, and sound level. T
 5. Update `NOTES.md` and push to GitHub.
 
 ## Lessons learned
+- To add a scene in the middle later, give the new shot its own frame numbers (Episode 3's lobby starts at 200 seconds) and join it in when making the video. Finished frames stay as they are.
+- Arial Black has no peso sign. `ep3.py` switches to Segoe UI Black for any text with it.
+- If ElevenLabs says free generations are busy, nothing is charged. Wait a few minutes and try again.
 - To change a finished video, make only the new or changed part.
 - A sleeping Sandesk tab can stall the export. Reload the tab and export again.
 - Sandesk drops subtitles if there is no video on the timeline yet.
