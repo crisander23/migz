@@ -6,7 +6,7 @@
 - Do not use "Member in Good Standing" as a meaning for the name.
 - Humor first, but educational. Relatable: real situations Filipino families know, in every scene. Painterly 3D, not plain 2D. ElevenLabs for voice only.
 - When changing a finished video, make only the missing parts.
-- Do not put videos on GitHub. Finished videos are kept in the owner's Google Drive. GitHub is the memory of how we make them: guides, notes, code, voices and pictures.
+- Do not put videos on GitHub. Finished videos and the clean scenes (no sound or subtitles) are kept in the owner's Google Drive. GitHub is the memory of how we make them: guides, notes, code, voices and pictures.
 - Do not mention other episode numbers in the spoken script. Each video should work by itself.
 - Characters are fictional. No real politicians or parties.
 

@@ -10,7 +10,7 @@ Every episode ends with "Payag ka ba?"
 4. Install the Python helpers: `pip install numpy pillow openpyxl`. Install ffmpeg too.
 5. Connect ElevenLabs in Claude for new voice lines, and Notion for ideas, scripts and captions (see `NOTION.md`). Install [Sandesk Editor](https://github.com/crisander23/sandesk-editor) for the timeline, subtitles and export.
 6. The WAV files are not here because they can be made again. Follow step 4 of `HOW-TO-MAKE-AN-EPISODE.md`, then run the music script. Tested on December 27, 2026 with a fresh copy: the sound of Episodes 2 and 3 came out identical.
-7. Videos are not here. Finished videos are in the owner's Google Drive. New episodes do not need the old ones. To edit an old episode, also copy its clean `scenes.mp4` from the first PC.
+7. Videos are not here. Finished videos are in the owner's Google Drive. New episodes do not need the old ones. To edit an old episode, download its clean scenes from the *Clean Scenes* folder in that Drive and save them as `scenes.mp4` in its folder (`ep2/`, `ep3/`).
 
 ## What is here
 | Folder or file | What it is |
