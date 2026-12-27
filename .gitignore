@@ -3,3 +3,8 @@ out/
 *.blend1
 .env
 ep*/voice/*.wav
+# no videos on GitHub
+*.mp4
+*.mov
+*.webm
+*.zip
