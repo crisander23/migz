@@ -24,7 +24,7 @@ Checked facts and sources:
 
 ## Next
 - Episode 2, "Bakit Migz?": video finished on December 27, 2026 (1:24), posted on December 27, 2026: https://www.facebook.com/reel/1501608071942887/ Files: `blender3d/ep2.py`, `ep2_voice.py`, `ep2_music.py`, and the `ep2/` folder. Facts: RA 6713, Sec. 4 and 5(a), https://lawphil.net/statutes/repacts/ra1989/ra_6713_1989.html
-- Next: Episode 3, Fresh Grad. Check the facts, then write the script.
+- Next: Episode 3, Fresh Grad. Script draft 1 and checked facts (RA 11261) are in Notion. Waiting for the owner's OK before recording the voices.
 - Check the laws and facts for each new episode before writing its script.
 - Open question: Lola or Lolo in episode 10.
 - Check that the page name is free on Facebook, Instagram and TikTok.
