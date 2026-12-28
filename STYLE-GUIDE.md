@@ -15,6 +15,7 @@ Migz has a problem > something absurd happens > "Bakit ganito?" > the real rule,
 
 ## Look
 - Stylized painterly 3D: chiseled flat face planes, brush-like textures, exaggerated proportions, bold eyebrows.
+- HD look for new videos: smooth cloth shirts, soft shadows, plain walls, light background blur (`blender3d/realism.py`).
 - Sets: sunlit loft, green office, red-curtain stage, blue night room.
 - Wide-angle close-ups, slight tilt, slow push-in, straight cuts. Characters move in a stop-motion rhythm (12 poses a second at 24 fps).
 
