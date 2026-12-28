@@ -5,7 +5,7 @@
 **Format:** vertical 1080x1920, 60 to 90 seconds, always ending with "Payag ka ba?"
 
 ## Characters
-- **Migz (hero):** real name Miguel. **MIGZ = May Isip ang Gen Z.** short black hair, thick eyebrows, beard, pearl earrings, oversized white tee. Palengke vendor's child. Hardworking, tired, honest. Says "Sana all."
+- **Migz (hero):** real name Miguel. **Job: software developer in the government.** **MIGZ = May Isip ang Gen Z.** short black hair, thick eyebrows, beard, pearl earrings, oversized white tee. Palengke vendor's child. Hardworking, tired, honest. Says "Sana all."
 - **Boy Pangako (rival):** tall flat-top hair, moustache, cream barong. Dances well, promises everything.
 - **Nanay:** hair in a bun, red-brown top. Tindera, warm and wise.
 - **Guests:** one per topic, such as Kongreso with a name tag. All fictional, no real politicians or parties.

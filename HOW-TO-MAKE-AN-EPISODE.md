@@ -76,7 +76,9 @@ Check the length, black frames, subtitle spelling and timing, and sound level. T
 
 ## Lessons learned
 - **HD look (from December 28, 2026):** use `blender3d/realism.py` for new videos. Call `realism.hd()` after building a scene and `realism.focus(cam, r)` after moving the camera. It adds softer shadows, bounced light, cloth and skin texture, smooth shirts and a light background blur. For night scenes use `hd(world=1)`. About 1.4 seconds a frame with two renders. Older episodes do not use it, so they stay the same.
-- Start new videos from `newyear.py` and `newyear_voice.py`: every shot has its own clock, so changing one shot's length does not break the others.
+- On a PC with 16 GB of memory, run one render at a time in the HD look. Two at once fill the memory and the C: drive. Episode 4 took about 75 minutes for 2,009 frames.
+- Keep subtitles off faces and off signs in the scene. Check every shot, not only the first ones.
+- Start new videos from `ep4.py` and `ep4_voice.py`: every shot has its own clock, so changing one shot's length does not break the others.
 - To add a scene in the middle later, give the new shot its own frame numbers (Episode 3's lobby starts at 200 seconds) and join it in when making the video. Finished frames stay as they are.
 - Arial Black has no peso sign. `ep3.py` switches to Segoe UI Black for any text with it.
 - If ElevenLabs says free generations are busy, nothing is charged. Wait a few minutes and try again.
